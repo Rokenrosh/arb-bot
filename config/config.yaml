@@ -1,0 +1,23 @@
+capital_usdt: 8000
+
+strategy:
+  open_threshold: 0.0001    # 0.01% per 8h (~13% APY)
+  close_threshold: 0.00002
+  max_basis_bps: 20
+  max_hold_duration: 168h   # 1 week
+
+risk:
+  max_exposure_usdt: 6400   # 80% of capital
+  max_position_usdt: 3200   # 40% of capital per position
+  max_daily_loss_usdt: 400  # 5% daily stop
+
+exchanges:
+  binance:
+    api_key: ${BINANCE_API_KEY}
+    api_secret: ${BINANCE_API_SECRET}
+  okx:
+    api_key: ${OKX_API_KEY}
+    api_secret: ${OKX_API_SECRET}
+    passphrase: ${OKX_PASSPHRASE}
+
+paper_mode: true
